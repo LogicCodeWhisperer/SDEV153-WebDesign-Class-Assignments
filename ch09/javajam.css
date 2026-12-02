@@ -109,11 +109,15 @@ table td, th {padding: 10px;}
 
 tr:nth-of-type(odd) { background-color: #D2B48E; }
 
+caption {font-size: 1em;
+         font-style: bold;}
+         
 form {display: flex;
       flex-direction: column;
-      padding-left: 1em; width: 80%; }
+      padding-left: 1em; 
+      width: 80%; }
 
-input, textarea { margin-bottom: .5em; }
+input, textarea {margin-bottom: .5em;}
 
 
 @media (min-width: 600px){
