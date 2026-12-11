@@ -38,24 +38,23 @@ if(myPhone)
 
 if (menu) 
 {
-
     let checkboxes = document.querySelectorAll('input[name="select"]');
 
-    checkboxes.forEach(function(box) {
-        box.addEventListener("change", function() 
+    checkboxes.forEach(function(argument) 
+    {
+        argument.addEventListener("change", function() 
         {
             let total = 0;
-            checkboxes.forEach(function(item) 
+            checkboxes.forEach(function(string) 
             {
-                if (item.checked) 
+                if (string.checked) 
                 {
-                    total += parseFloat(item.value);
+                    total += parseFloat(string.value);
                 }
             });
             document.getElementById("total").textContent = total.toFixed(2);
         });
     });
-
 }
 
     
