@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="codinghelpcenter.css">
+    <link rel="icon" href="Images/CHCLogo.png" sizes="32x32" type="image/x-icon">
+    <title>Coding Help Center</title>
+</head>
+<body>
+<div id="wrapper">
+ <header>
+  <h1><a href="index.html">Coding Help Center</a></h1>
+ </header>
+<nav>
+  <ul>
+    <div class="navimage"></div>
+    <li><a class="button" href="index.html">Home</a></li>
+    <li><a class="button" href="diagrams.html">Diagrams</a></li>
+    <li><a class="button" style="color:#0074a1">GitHub Setup</a></li>
+    <li><a class="button" href="languagesetup.html">Language Setup</a></li>
+    <li><a class="button" href="IDEs.html">IDE's</a></li>
+    <li><a class="button" href="resources.html">Resources</a></li>
+  </ul>
+</nav>
+<main>
+  <h2>Setup GitHub and Repositories</h2>
+  <h2 style="color: red">* Page Still Under Construction *</h2>
+  <h3 style="font-size: 1.2em; background-color: #1f1f1f; color: red;">Important note instructors:</h3>
+    <p>
+      Instead of creating multiple accounts, use this website to walk students through the setup process. 
+      Create a single GitHub account named for the course and use that account for each term. 
+      You can create a repository named after the exact class such as "SDEV200-Java-SP26-Term2" or 
+      "CSCI101-C++-FL26-Term1" to keep the process effectively simple and efficient, minimizing struggles 
+      while starting the course with a fresh set of eyes. If you do not want to overload the GitHub account 
+      with repositories, you can remove them by using GitHub Desktop which will be included here.
+    </p>
+    <h3>Create your GitHub account</h3>
+    <div id="h3wrapper" class="center-content">
+    <p>
+      If you do not have a GitHub account, please go to <a href="https://github.com/" title="https://github.com">GitHub.com</a> 
+      and set up your account. Below is a photo of all you need, after setting it up, you need to verify the account 
+      using the GitHub email you recieved.
+    </p>
+    <div id="GitHubAccount"></div>
+    </div>
+    <h4>Optional: Setup GitHub Desktop</h4>
+    <div id="h4wrapper" class="center-content">
+    <h5>Install and sign in:</h5>
+      <p>
+        If you plan on using VS Code as your IDE, the <a href="IDEs.html">IDE's</a> page will go over installing Git which is not needed for this 
+        method because GitHub desktop uses its own version embedded in the application. Thats not to say you cannot use both, I actually have both
+        just in case I decide to use another IDE. After your account is created, you can start seting up your GitHub repositories using 
+        <a href="https://github.com/apps/desktop" title="https://github.com/apps/desktop">GitHub Desktop</a>. You will download and install the 
+        application, ensuring that you can easily access the shortcut icon to make changes as needed. Sign in using your GitHub account information.   
+      </p>
+      <div id="GitHubDesktop"></div>
+    <hr>
+    <h5>Create Repository:</h5>
+      <p>
+        Once you have successfully signed in you can immediately create a repository which you can push to your github account. I do want to note, 
+        you can create and push your files to GitHub using the GitHub Desktop application explicitly, so it does not matter which IDE you use as long as you are
+        saving your project files in the correct repository folder. To create a new repository click "Create new repository on your local drive" as 
+        seen below.
+    </p>
+    <div id="CreateRepo"></div>
+      <p>
+        Name the repository according to the project as this will be the projects root folder. Choose the location; I would recommend keeping your project on your local 
+        drive. Although you are placing the folder in your user documents folder, if you do not have one drive disabled, it will likely sync to the cloud. 
+        I personally create an entirely different folder where I store all my repositories.
+      </p>
+      <p style="border: 2px solid #00415a">
+        Once you have created your repository, you can open the folder in your IDE and start creating files to write code; however, if you have not installed the 
+        proper software for the language you want to write in, you will need to do that first. Visit the <a href="languagesetup.html">Language Setup</a> page which
+        includes a couple.
+      </p>
+    <hr>
+    <h5>Using GitHub Desktop:</h5>
+      <p>
+        Using the application is quite easy, After creating your first repository, you will see a menu on the left side of the window. Click the drop 
+        arrow in the top right, this will display the different repositories. above the repository list, you will see an add button with a drop arrow 
+        where you will see options to Clone, Create new, or Add an existing repository as seen below.   
+
+      </p>
+      <div id="flow" class="justify">
+        <section>   
+          <img src="Images/GitHub/GitHubDesktop/AfterLogin/AfterCreatingRepository.png" alt="Left Window Menu" width="320.32" height="203.28" class="center-content">
+        </section>         
+        <section>
+          <img src="Images/GitHub/GitHubDesktop/AfterLogin/CloneCreateAddRepository.png" alt="Clone Create Add Repository" width="320.416" height="157.216"  style="padding-top: 10px" class="center-content smalltable">
+          <img src="Images/GitHub/GitHubDesktop/AfterLogin/CloneCreateAddRepository.png" alt="Clone Create Add Repository" width="414.3" height="203.28"  class="center-content mediumtable">
+        </section>
+      </div>
+  </div>
+</main>
+  <footer>
+    Copyright &copy; 2026 Coding Help Center<br>
+    <a href="mailto:codinghelpcenter@example.com">codinghelpcenter@example.com</a>
+    <div><script>document.write("This page was last modified on: ", document.lastModified)</script></div>
+  </footer>
+</div>  
+</body>
+</html>
+

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="codinghelpcenter.css">
+    <title>Coding Help Center</title>
+</head>
+<body>
+<div id="wrapper">
+<header>
+  <h1><a href="index.html">Coding Help Center</a></h1>
+</header>
+<nav>
+  <ul>
+    <div class="navimage"></div>
+    <li><a class="button" href="index.html">Home</a></li>
+    <li><a class="button" style="color:#0074a1">Diagrams</a></li>
+    <li><a class="button" href="githubsetup.html">GitHub Setup</a></li>
+    <li><a class="button" href="languagesetup.html">Language Setup</a></li>
+    <li><a class="button" href="IDEs.html">IDE's</a></li>
+    <li><a class="button" href="resources.html">Resources</a></li>
+  </ul>
+</nav>
+<main>
+  <h2>Diagrams Matter</h2>
+  <p>
+      Diagrams play a huge role in effective planning whether you are building a program, website, entity relationship, or 
+      network. They help keep the project on track while assisting the person or team by shifting their focus on what 
+      has been accomplished, what still needs done, and allow the full view of logic flow. While it is nice to rely on something 
+      you are familiar with, there are many options to choose from so feel free to explore beyond what is shown here. Below are 
+      some options; however, the focus here will be drawio because it is free, has an offline version, and can be integrated with 
+      Microsoft Word as long as you have administrative privileges. If you are using a student account this is likely not allowed 
+      which is a bummer but a nice option otherwise.
+  </p>
+  <div class="table-container">
+    <table class="oddrow">
+    <caption>Links</caption>
+        <th><a href="https://www.drawio.com" title="https://www.drawio.com">Drawio</a></th>
+      <tr>
+        <th><a href="https://lucid.co/lucidchart/landing/flowchart-software" title="https://lucid.co/lucidchart/landing/flowchart-software">Lucidchart</a></th>
+      </tr>
+      <tr>  
+        <th><a href="https://creately.com/" title="https://creately.com">Creatly</a></th>
+      </tr>  
+    </table>
+  </div>
+  <h3>Drawio Examples</h3>
+  <div id="flow" class="justify">
+  <section>   
+    <h3 class="h3imgHeader">Entity Relationships</h3>
+      <img src="Images/Diagram/ERDExample.png" alt="Entity Relationship" width="320px" height="348px" class="center-content">
+  </section>         
+  <section>  
+    <h3 class="h3imgHeader">Flow Charts</h3>
+      <img src="Images/Diagram/FCExample.png" alt="Flow Chart" width="320px" height="348px" class="center-content">
+  </section>         
+  <section>
+    <h3 class="h3imgHeader">Cloud Networks</h3>
+      <img src="Images/Diagram/CloudNetworkDeployment.png" alt="Cloud Network Deployment" width="320px" height="348px" class="center-content">
+  </section>
+  </div>
+  <h3>Raptor</h3>
+  <div id="h3wrapper" class="center-content">
+  <p>Raptor is a flowchart based programming environment, commonly used to teach new students how to visualize the flow 
+     of logic. Students learn about variables, loops, decisions and arrays while building an executable flowchart program 
+     to visually trace the logic, allowing them to focus on logic and problem-solving. Before following this 
+     <a href="https://www.raptor.martincarlisle.com/" title="https://www.raptor.martincarlisle.com">Raptor Link</a>, note that you will need to scroll down the page 
+     just over half way to find the downloads. You will then choose the version for your opperating system, if you will only 
+     be using windows, download the windows only version as seen below. 
+  </p>
+  <div id="raptorDownload"></div>
+  </div>
+  <h4>Reverse Raptor loop Logic</h4>
+  <div id="h4wrapper" class="center-content">
+  <p>In programming you will build loops that, once the condition is false, the program exits. In raptor, you will find that the loop 
+     continues while the condition is false and only exits on true. This can create some confusion. You can build your loop in a 
+     programming language to continue while false as well, though, continuing while false, the condition itself is still recognized 
+     as true. To help reverse this logic in raptor, follow these steps:
+  </p>
+  <div id="flow" class="justify">
+  <section>   
+    <h3 class="h3imgHeader">Before Reverse</h3>
+      <img src="Images/Diagram/RaptorLoop/BeforeReverse.png" alt="Before Reverse" class="raptor-img2 center-content">
+  </section>         
+  <section>  
+    <h3 class="h3imgHeader">After Reverse</h3>
+      <img src="Images/Diagram/RaptorLoop/AfterReverse.png" alt="After Reverse" class="raptor-img3 center-content">
+  </section>
+  </div>
+  <table style="width: 90%; max-width: 650px; border: none ">
+      <tr>
+        <th></th>
+      </tr>
+      <tr>
+        <td class="vAlignTop">Step&nbsp;1:</td>
+        <td class="columntextJ">Make sure raptor is closed as you will be editing the registry. Take note that the folder icon in the registry editor represents a key.</td>
+      </tr>
+	    <tr>
+        <td class="vAlignTop">Step&nbsp;2:</td>
+        <td class="columntextJ">Open the registry editor by pressing <span class="keyboard-key">&#x229E;</span> + <span class="keyboard-key">R</span>, type 
+                                <span>regedit</span>, press <span class="keyboard-key">ENTER</span><br>
+                                <b>Note: </b>You can also just search <span>regedit</span> in the windows search bar.</td>
+      </tr>
+      <tr>
+        <td class="vAlignTop">Step&nbsp;3:</td>
+        <td class="columntextJ">Find HKEY_LOCAL_MACHINE and expand the key.</td>
+      </tr>
+      <tr>
+        <td class="vAlignTop">Step&nbsp;4:</td>
+        <td class="columntextJ">Right click the SOFTWARE key, under new, select Key and name the new key Raptor.<br>
+                                <img src="Images/Diagram/RaptorLoop/NewSOFTWAREKey.png" class="img"></td>
+      </tr>
+      <tr>
+        <td class="vAlignTop">Step&nbsp;5:</td>
+        <td class="columntextJ">Right click the new Raptor key, under new, select String Value and name the value reverse_loop_logic.<br>
+                                <img src="Images/Diagram/RaptorLoop/StringValue.png" class="img"></td>
+      </tr>
+      <tr>
+        <td class="vAlignTop">Step&nbsp;6:</td>
+        <td class="columntextJ">Double click reverse_loop_logic and type <span>true</span> in the Value data field then click OK.<br>
+                                <img src="Images/Diagram/RaptorLoop/ValueData.png" class="img"></td>
+      </tr>
+      <tr>
+        <td colspan="3" class="columntextJ">After reversing the logic, if you had any previous Raptor flowcharts, they will be reversed automatically by replacing your 
+                                            previous condition with not(previous condition). Exploring the program beyond the course could potentially be beneficial to 
+                                            your understanding of logical flow.</td>
+      </tr>
+    </table>
+  </div>
+</main>
+<footer>
+  Copyright &copy; 2026 Coding Help Center<br>
+  <a href="mailto:codinghelpcenter@example.com">codinghelpcenter@example.com</a>
+  <div><script>document.write("This page was last modified on: ", document.lastModified)</script></div>
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,490 @@
+* {box-sizing:border-box;}
+
+/*Small Site body*/
+body {margin: 0;
+      background-image: url(Images/MainBackground.jpg); 
+      color: #978e57;
+      font-family: Tahoma, Arial, sans-serif;}
+
+/*Small Site Header (where site name is seen by user)*/
+header {color:#747d81;
+        text-align: center;
+        background-color: #00415a;
+        background-image: url(Images/CHCHeaderMobile.png);
+        background-repeat: no-repeat;
+        padding: 25px 0 5px 125px;
+        height: 128px;}
+
+header a {text-decoration: none}
+header a:link {color: #747d81}
+header a:visited {color: #747d81}
+header a:hover {color: #0074a1}
+
+/*Small Horizontal separator bar*/
+hr {border: none; 
+    border-top: 4px solid gray;}
+
+/*Small Section Heading*/
+h1 {font-size: 2.2em;
+    padding-top: 15px;}
+
+h2 {font-size: 2em;
+    text-align: center;}
+
+h3 {background-color: #638b9b;
+    color: #00415a;
+    text-align: center;
+    font-size: 1.5em}
+
+h4 {background-color: #00415a;
+    color: #638b9b;
+    text-align: center;
+    font-size: 1.2em;
+    text-transform: uppercase;
+    padding-left: .5em;
+    padding-bottom: 0;
+    clear: left;}
+
+
+h5 {font-size: 1em;
+    color: #638b9b;
+    text-decoration:wavy;
+    width: 350px;}
+
+/*Small Navigation bar*/
+nav {background-color: #1f1f1f;
+     text-align: center;
+     font-weight: bold;
+     font-size: .8em;
+     position: sticky;
+     top: 0;
+     border-bottom: 2px solid #978e57;
+     border-top: 2px solid #978e57;}
+
+nav a {text-decoration: none;}
+nav a:link {color: #1f1f1f;}
+nav a:visited {color: #00415a}
+nav a:hover {color: #0074a1;}
+
+nav li {padding: .5em 1em .5em 1em; /*Navigation List*/
+        width: 100%;
+        margin: auto;}
+
+nav ul {list-style: none;
+        margin: 0;
+        padding: 0;
+        font-size: 1.25em;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-auto-flow: row;
+        gap: 0;
+        justify-items: stretch;}
+
+.navimage {display: none;}
+
+/*Small Main Content*/
+main {padding: 0 2em 5em;
+      display: block;
+      background-color: #1f1f1f}
+
+main h2, h3, h4, p, div, dl {padding: 0 1em 0 1em;}
+
+main ul {padding:5px 0 5px 2em;}
+main li {padding:5px 0 5px 0;}
+        /* padding-left: 4em;       /* Space for the bold label */
+        /* text-indent: -4em;}      /* Pull first line back so label sits at start */
+
+/*Small Paragraph*/
+p {text-align: justify;
+   line-height: 20px;}
+
+/*Small Anchor*/
+a {color: #747d81;
+   text-decoration: none;
+   line-height: 150%;}
+
+a:hover{color: #0074a1;}
+
+/*Small Image Styles*/
+img {padding-left: 10px;
+     padding-right: 10px;}
+
+/*Small Span styles*/
+span {color: azure}
+
+/*Small Site Footing*/
+footer {background-color: #00415a;
+        font-size: .75em;
+        font-style: italic;
+        text-align: center;
+        padding: 1em;
+        border-top: 2px solid #978e57;}
+
+/*Small Classes*/
+.noBullet {list-style-type: none;}
+
+.h4align {padding-left: .5em;
+          padding-bottom: 0;
+          clear: left;}
+
+.h4pAlign {padding: 0 6em 0;}
+
+.details {padding-left: 20%;
+          padding-right: 20%;
+          overflow: auto;}
+
+.button {background: gray; 
+         padding:8px; 
+         text-align: center; 
+         border-radius: 10px; 
+         box-shadow: 0 5px 10px rgba(0,0,0,1); 
+         text-decoration: none;
+         color: #00415a; 
+         font-weight: bold;  
+         transition: background 0s, color 0s; 
+         display: grid;}
+
+.keyboard-key {display: inline-block;
+               background-color: #e6e6e6;
+               border-radius: 5px;
+               padding: 0px 5px;
+               text-align: center;
+               color: #222;
+               font-weight: bold;
+               font-size: .75em;
+               font-family: Arial, sans-serif;}
+
+.img {width: 70%;
+      min-width: 300px;
+      max-width: 400px;
+      height: auto;}
+
+.tableimg {width: 70%;
+           min-width: 200px;
+           max-width: 400px;
+           height: auto;}
+
+.center-content {display: block; 
+                 margin-left: auto; 
+                 margin-right: auto;}
+
+.textBlack {color: black}
+
+/*Small IDs*/
+#wrapper {background-color: #1f1f1f;
+          padding: 0}
+
+.h1wrapper {width:90%}
+
+#mobile {display: inline;}
+#desktop {display: none}
+
+
+#submitMain {display: none}
+
+/*Page Specific*/
+/*Small Diagrams Page*/
+.ulPhoto {padding: 5px 0 5px 65px;}
+
+.table-container {display: flex;
+                  justify-content: center;
+                  width: 100%;
+                  padding: 0 15px;
+                  box-sizing: border-box;}
+
+#raptorDownload {background-image: url(Images/Diagram/RaptorDownloadMobile.png);
+                 background-size: 100% 100%;
+                 background-repeat: no-repeat;
+                 width: 320px;
+                 height: 297.54px;
+                 margin: auto;}
+
+.raptor-img2 {width: 316px}
+.raptor-img3 {width: 316px}
+
+.h3imgHeader {background-color: #1f1f1f; 
+              color: #978e57;}
+
+/*Small IDEs Page*/
+#vscode {background-image: url(Images/IDE/VSCodeDownloadMobile.png);
+         background-size: 100% 100%;
+         background-repeat: no-repeat;
+         width: 401.05px;
+         height: 208px;
+         margin: auto;}
+
+#Javainlay {background-image: url(Images/IDE/Settings/JavaInlayMobile.png);
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            width: 320px;
+            height: 155.2px;
+            margin: auto;}
+
+.mediumtable {display: none}
+
+#Winget {background-image: url(Images/IDE/PowerShellGitInstallMobile.png);
+         background-size: 100% 100%;
+         background-repeat: no-repeat;
+         width: 320.28px;
+         height: 150.72px;
+         margin: auto;}
+
+/*Small GitHub Setup Page*/
+#GitHubAccount {background-image: url(Images/GitHub/AccountCreationMobile.png);
+                background-size: 100% 100%;
+                background-repeat: no-repeat;
+                width: 332.8px;
+                height: 424px;
+                margin: auto;}
+        
+#GitHubDesktop {background-image: url(Images/GitHub/GitHubDesktop/GitHubDesktopSmall.png);
+                background-size: 100% 100%;
+                background-repeat: no-repeat;
+                width: 250px;
+                height: 400px;
+                margin: auto;}
+
+#CreateRepo {background-image: url(Images/GitHub/GitHubDesktop/CreateRepositorySmall.png);
+             background-size: 100% 100%;
+             background-repeat: no-repeat;
+             width: 326px;
+             height: 309.5px;
+             margin: auto;}
+
+.imgGHS {width: 200px;
+         height: auto;}
+
+/*Small Language Setup page*/
+#JDK  {background-image: url(Images/Language_Setup/JDKwindowsMobile.png);
+       background-size: 100% 100%;
+       background-repeat: no-repeat;
+       width: 320.01px;
+       height: 405.18px;
+       margin: auto;}
+
+
+
+/*Resources page*/
+.pagebutton {background: gray; 
+             padding:8px; 
+             text-align: center; 
+             border-radius: 10px; 
+             box-shadow: 0 5px 10px rgba(0,0,0,1); 
+             text-decoration: none;
+             color: #00415a; 
+             font-weight: bold;  
+             transition: background 0s, color 0s; }
+
+/*Small Feedback page, found with link on Resources page*/
+form {display: flex;
+      flex-direction: column;
+      padding-left: 1em; 
+      width: 250px}
+
+form label {width: 400px}
+
+input, textarea {margin-bottom: .5em;}
+
+/*Small Diagrams and IDEs pages*/
+table {margin:auto;
+       text-align: center;
+       border:2px solid #978e57;
+       border-spacing: 0;
+       width: 240px;
+       border-collapse: collapse;} /*Allows bottom boarder (IDEs themes examples table center)*/
+
+.BorderBlack {border: 2px solid black;}
+
+.BorderGray {border: 2px solid gray}
+.BorderTopGray {border-top: 2px solid gray;}
+.BorderRightGray {border-right: 2px solid gray;}
+.BorderBottomGray {border-bottom: 2px solid gray;}
+.BorderLeftGray {border-left: 2px solid gray;}
+
+.vAlignTop {vertical-align: top;}
+
+.columntextJ {text-align: justify;
+              line-height: 20px;}
+
+caption {font-weight: bold;
+         font-size: 1.2em;}
+table td, th {padding: 10px;}             
+.oddrow tr:nth-of-type(odd) {background-color: #00415a;
+                             color: #978e57}           /*Odd table row color*/     
+.evenrow tr:nth-of-type(even) {background-color: gray;
+                               color: #00415a;}        /*Even table row color*/
+
+.BackgroundBlue {background-color: #00415a;
+                 line-height: 5px;}
+.BackgroundGray {background-color: gray;
+                 line-height: 5px;
+                 color: #00415a}
+
+
+
+/*Inherits from small*/
+@media (min-width: 854px){
+/*Medium site header (where site name is seen by user)*/
+header {text-align: center;
+        padding: 1px 0 0 0;}
+
+/*Medium Section Heading*/
+h1 {font-size: 3em;}
+
+h4 {margin-left: 10%;
+    margin-right: 10%}
+
+/*Medium Navigation*/
+nav ul {display: flex;         /*Navigation Unstructured List*/
+        flex-direction: row;
+        flex-flow: row nowrap;
+        margin-left: auto;
+        margin-right: auto;}
+     
+/*Medium Diagrams page*/
+#raptorDownload {background-image: url(Images/Diagram/RaptorDownloadDesktop.png);
+                 width: 643.2px;
+                 height: 313.2px;}
+
+.raptor-img2 {width: 350px;}
+.raptor-img3 {width: 337px}
+
+/*Medium IDEs page*/
+#vscode {background-image: url(Images/IDE/VSCodeDownloadDesktop.png);
+         width: 601.8px;
+         height: 313.2px;}
+
+#Javainlay {background-image: url(Images/IDE/Settings/JavaInlayDesktop.png);
+            width: 504.75px;
+            height: 145.5px;}
+
+.smalltable {display: none}
+.mediumtable {display: table;}
+
+#Winget {background-image: url(Images/IDE/PowerShellGitInstallDesktop.png);
+         width: 614.8px;
+         height: 192px;}
+
+
+/*Medium Language Setup page*/
+#JDK {background-image: url(Images/Language_Setup/JDKwindowsDesktop.png);
+      width: 711px;
+      height: 367.5px;}
+
+
+
+/*Medium Classes*/
+.justify {justify-content: center;  /*Centers images with headers in flex*/
+          align-items: flex-start;
+          text-align: center;}
+
+.img {max-width: 500px;}
+
+.details {display: flex;
+          flex-direction: row;}
+
+.tableimg {min-width: 250px;}
+.width500 {width: 500px;}
+
+/*Medium IDs*/
+#flow {display: flex;
+       flex-direction: row;}
+
+#h3wrapper{padding-left: 1em;
+           width: 90%;}
+
+#h4wrapper {padding-left: 1em;
+            width: 80%;}
+
+#mobile {display: none}
+
+#desktop {display: inline}
+}
+
+
+
+
+/*Inherits from Medium and small*/
+@media (min-width: 1280px){
+/*Large site header (where site name is seen by user)*/
+header {background-image: none;
+        grid-area: h; 
+        padding: 0;
+        border-bottom: 2px solid #978e57;}
+
+/*Large Navigation*/
+nav {grid-area: n;
+     white-space: nowrap;
+     display: flex;
+     flex-wrap: nowrap;
+     margin: 0;
+     padding:0;
+     position: fixed;
+     width: 250px;
+     font-size: 1em;
+     border-bottom: none;
+     border-top: none;}
+     
+
+nav li{display: inline-block;}        /*Navigation List*/
+nav ul {flex-direction: column;}      /*Navigation Unstructured List*/
+
+/*Large Section Heading*/
+h1 {font-size: 3em;}
+
+/*Large Main Content*/
+main   {grid-area: m; 
+        padding: 40px;
+        border-left: 2px solid #978e57;}
+
+/*Large Footing*/
+footer {grid-area: f;}
+
+/*Diagrams Page*/
+#raptorDownload {background-image: url(Images/Diagram/RaptorDownloadDesktop.png);
+                 width: 804px;
+                 height: 391.5px;}
+
+/*Large IDEs page*/
+#vscode {background-image: url(Images/IDE/VSCodeDownloadDesktop.png);
+         width: 752.25px;
+         height: 391.5px;}
+
+/*Large GitHub Setup page*/
+#GitHubAccount {background-image: url(Images/GitHub/AccountCreationDesktop.png);
+                width: 700px;
+                height: 400px;}
+
+#GitHubDesktop {background-image: url(Images/GitHub/GitHubDesktop/GitHubDesktoplarge.png);
+                width: 700px;
+                height: 400px;}
+
+#CreateRepo {background-image: url(Images/GitHub/GitHubDesktop/CreateRepositoryLarge.png);
+             width: 570.8px;
+             height: 363.2px;}
+
+/*Large Classes*/
+.navWrapper {width: 250px}
+
+.navimage {background-image: url(Images/CHCHeaderDesktop.png); 
+           height: 128px;                      /*Fixed height*/
+           width: 250px;                       /*Fixed width*/
+           position: relative;                 /*Sets above navbar*/
+           border-bottom: 2px solid #978e57;
+           display: block;}
+
+.navbar {background-color: #333;
+         overflow: hidden;}
+
+
+
+/*Large IDs*/
+#wrapper {display: grid;
+          grid-template: "n h"
+                         "n m"
+                         "f f"
+                        /250px;
+          max-width: 1920px;
+          margin: auto;}
+
+}
