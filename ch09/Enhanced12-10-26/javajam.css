@@ -78,6 +78,10 @@ footer {background-color: #D2B48C;
           padding-right: 20%;
           overflow: auto;}
 
+.menutotal {text-align: right;
+            padding-right: 5em;
+            font-weight: bold;}
+
 #homehero {background-image: url(Images/road.jpg);
            background-size: 100% 100%;
            background-repeat: no-repeat;
@@ -109,8 +113,7 @@ table td, th {padding: 10px;}
 
 tr:nth-of-type(odd) { background-color: #D2B48E; }
 
-caption {font-size: 1em;
-         font-style: bold;}
+caption {font-size: 1em;}
          
 form {display: flex;
       flex-direction: column;
