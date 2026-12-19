@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visit Coding Help Center for information, common issues/error fixes, 
+                                      and an easy guide to setup software development tools.">
+    <link rel="stylesheet" href="codinghelpcenter.css">
+    <link rel="icon" href="Images/CHCLogo.png" sizes="32x32" type="image/x-icon">
+    <title>Coding Help Center</title>
+</head>
+<body>
+<div id="wrapper">
+<header>
+  <h1><a href="index.html">Coding Help Center</a></h1>
+</header>
+
+<!-- submitNav changes display to none after form submit using JS file -->
+<nav id="submitNav">
+  
+   <ul>
+    <li class="navimage"></li>
+    <li><a class="button" href="index.html">Home</a></li>
+    <li><a class="button" href="diagrams.html">Diagrams</a></li>
+    <li><a class="button" href="githubsetup.html">GitHub Setup</a></li>
+    <li><a class="button" href="languagesetup.html">Language Setup</a></li>
+    <li><a class="button" href="IDEs.html">IDE's</a></li>
+    <li><a class="button" href="resources.html">Resources</a></li>
+  </ul>
+</nav>
+
+<!-- Displays before form submit -->
+<main>
+<div id="main" style="display: block">
+  <h2>Apply to Help</h2>
+  <p>Fill out the form below. Let us know what contrabutions you can make in the effort to help others<br>
+     <b>Note: </b> all fields are required.</p>
+  <form method="post" id="app" action="https://formspree.io/f/mdegrnpl">
+    <label for="FName">First Name:<span style="color: red">*</span></label>
+    <input type="text" name="FName" id="FName" required>
+    <label for="LName">Last Name:<span style="color: red">*</span></label>
+    <input type="text" name="LName" id="LName" required>
+    <label for="Address">Street Address:<span style="color: red">*</span></label>
+    <input type="text" name="Address" id="Address" required>
+    <label for="City">City:<span style="color: red">*</span></label>
+    <input type="text" name="City" id="City" required>
+
+    <!-- Uses JS file to validate character input -->
+    <label for="State">State:<span style="color: red">*</span></label>
+    <input type="text" name="State" id="State" required minlength="2" maxlength="2" placeholder="Ex: IN"
+           pattern="[A-Z]{2}">
+    <label id="stateError" style="color: red; display: none"></label>
+
+    <label for="Zip">Zip Code:<span style="color: red">*</span></label>
+    <input type="text" name="Zip" id="Zip" required minlength="5" maxlength="5" placeholder="Ex: 12345">
+    <label id="ZipError" style="color: red; display: none"></label>
+
+    <!-- Uses JS file to validate format -->
+    <label for="Phone">Phone Number:<span style="color: red">*</span></label>
+    <input type="text" name="Phone" id="Phone" required maxlength="14" 
+           placeholder="Ex: (888) 555-5555 or 888-555-5555">
+    <label id="phoneError" style="color: red; display: none"></label>
+    
+    <!-- Uses JS file to validate format -->
+    <label for="Email">E-mail:<span style="color: red">*</span></label>
+    <input type="text" name="Email" id="Email" required placeholder="Ex: codinghelpcenter@example.com">
+    <label id="emailError" style="color: red; display: none"></label>
+    
+    <label for="Start">Start Date:<span style="color: red">*</span></label>
+    <input type="date" name="Start" id="Start" required>
+
+    <!-- Uses JS file to change remaining character count -->
+    <label for="text">Experience:<span style="color: red">*</span></label>
+    <textarea name="Experience" id="text" rows="8" required maxlength="300" style="width: 400px"></textarea>
+    <label style="text-align: right;"><span id="characterCount" style="color: #978e57">300 characters remaining</span></label>
+    <input type="submit" value="Apply Now" id="Submit" style="width: 80px;">
+  </form>
+  <br>
+    <a class="pagebutton" href="resources.html">Return to Resources</a>
+</div>
+
+<!-- Displays after form submit using JS file-->
+<div id="submitMain" style="display: none">
+  <h2>Thank you for Applying!</h2>
+  <ul class="noBullet">
+    <li><label>Fist Name:</label> <label id="displayFName"></label></li>
+    <li><label>Last Name:</label> <label id="displayLName"></label></li>
+    <li><label>Street Address:</label> <label id="displayAddress"></label></li>
+    <li><label>City:</label> <label id="displayCity"></label></li>
+    <li><label>State:</label> <label id="displayState"></label></li>
+    <li><label>Zip Code:</label> <label id="displayZip"></label></li>
+    <li><label>Phone Number:</label> <label id="displayPhone"></label></li>
+    <li><label>E-mail: </label><label id="displayEmail"></label></li>
+    <li><label>Start Date:</label> <label id="displayStart"></label></li>      <!-- Uses JS file to format date for detected region -->
+    <li><label>Experience: </label><label id="displayExperience"></label></li>
+  </ul>
+    <p>
+      We will take your experience into consideration.
+    </p>
+    <a class="pagebutton" href="resources.html">Return to Resources</a>
+</div>
+</main>
+
+<footer>
+  Copyright &copy; 2026 Coding Help Center<br>
+  <a href="mailto:codinghelpcenter@example.com">codinghelpcenter@example.com</a>
+  <div><script>document.write("This page was last modified on: ", document.lastModified)</script></div>
+</footer>
+</div>
+<script src="codinghelpcenter.js"></script>
+</body>
+</html>

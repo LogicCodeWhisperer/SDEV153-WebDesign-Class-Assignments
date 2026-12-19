@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visit Coding Help Center for information, common issues/error fixes, 
+                                      and an easy guide to setup software development tools.">
+    <link rel="stylesheet" href="codinghelpcenter.css">
+    <link rel="icon" href="Images/CHCLogo.png" sizes="32x32" type="image/x-icon">
+    <title>Coding Help Center</title>
+</head>
+<body>
+<div id="wrapper">
+<header>
+  <h1><a href="index.html">Coding Help Center</a></h1>
+</header>
+<nav>
+   <ul>
+    <li class="navimage"></li>
+    <li><a class="button" href="index.html">Home</a></li>
+    <li><a class="button" href="diagrams.html">Diagrams</a></li>
+    <li><a class="button" href="githubsetup.html">GitHub Setup</a></li>
+    <li><a class="button" href="languagesetup.html">Language Setup</a></li>
+    <li><a class="button" style="color:#0074a1">IDE's</a></li>
+    <li><a class="button" href="resources.html">Resources</a></li>
+  </ul>
+</nav>
+<main>
+  <h2>Integrated Development Environment's</h2>
+  <p>
+    Below are a few links to some IDE's that may be useful; download and install the one you prefer. These IDE's come with their own strengths 
+    and weaknesses; however, Visual Studio Code is the focus of this site. This page assumes you already have a GitHub account and can sign in once 
+    Visual Studio Code is installed. Steps reguarding how to set up your ropsitories to push your project files to GitHub will be found 
+    on the <a href="githubsetup.html" title="Link to this website's GitHub Setup page">GitHub Setup</a> page. This page also assumes you already have language essentials installed that allow 
+    your computer to read the languages mentioned in the extensions section, if you have not installed those before coming here, you can look 
+    at the <a href="languagesetup.html" title="Link to this website's Language Setup page">Language Setup</a> page and ensure you have them.
+    </p> 
+    <table class="oddrow">
+      <caption>Links</caption>
+        <tr>
+          <th><a href="https://code.visualstudio.com" title="https://code.visualstudio.com">Visual Studio Code</a></th> 
+        </tr>
+        <tr>
+          <th><a href="https://spider.eng.auburn.edu/user-cgi/grasp/grasp.pl?;dl=download_jgrasp.html" title="https://spider.eng.auburn.edu/user-cgi/grasp/grasp.pl?;dl=download_jgrasp.html">jGRASP</a></th>
+        </tr>
+        <tr>  
+          <th><a href="https://notepad-plus-plus.org/downloads/" title="https://notepad-plus-plus.org/downloads">Notpad++</a></th>
+        </tr>  
+    </table>
+  <h3>Visual Studio Code</h3>
+  <div class="center-content h3wrapper">
+  <p>
+     Upon following the Visual Studio Code link; in the top right corner of the page you will see "Download for Windows", ignoring the drop arrow, 
+     download and install the software. Choose the appropriate settings, if you are a student, the default settings will work fine for your projects. 
+  </p>
+  <div id="vscode"></div>
+  <p class="justify">
+     After installing, continue with GitHub sign in.
+  </p>
+  <hr>
+  <p>
+      Additionally, You will need to install Git which is a version control system that tracks changes in your source code. Git acts
+      as the local manager of your project. You will need Git on your computer in order to create repositories (projects) that can be 
+      pushed to GitHub through VS Code.
+      <br><br>
+      Run this command in your Windows Command Prompt:
+  </p>
+    <ul class="noBullet">
+      <li style="color:azure">winget --version</li>
+    </ul>
+    <img src="Images/IDE/WingetVersion.png" alt="Winget version command" class="img center-content" style="max-width: 400px">
+    <p>
+      This will confirm whether or not you have a version of the winget tool installed. If you do not have the tool, you can either install 
+      it or continue to the link and install Git manually.
+      <br><br><br>
+      However, if you do have it installed, you can run this command in Windows Powershell:
+    </p>
+    <ul class="noBullet">
+      <li style="color:azure">winget install --id Git.Git -e --source winget</li>
+    </ul>
+    <div id="Winget"></div>
+    <p>The code above will do an automatic install and you will be all set to start creating repositories.</p>
+    <table class="oddrow">
+      <caption>Link</caption>
+      <tr>
+          <th><a href="https://git-scm.com/install/windows" title="https://git-scm.com/install/windows">Git &rarr; Windows Install</a></th>
+      </tr>
+    </table>
+  </div>
+  <h4>Settings</h4>
+  <div class="center-content h4wrapper">
+  <h5>Inline Suggestions:</h5>
+  <p>
+    If you have copilot running in VS Code, you can change the inline suggestions that prompt you with what the it assumes you 
+    want to place in your code next. It looks nice at first but can become pretty annoying after while. There is also a limit to 
+    the amount you can use per month. I highly recommend that you turn this setting off and only use it when you are stuck. If 
+    you are good with prompting AI, this tool is usful in the same sense that you can describe what you want the secetion of the 
+    program to do in plain english and you will see a coding suggestion appear. I also encourage that you look through the code 
+    and understand what the code will be doing before accepting it. This is crucial for what the expected output is for a potential 
+    return value to another section of your program. To turn these suggestions on/off, see the image below: 
+  </p>
+  <img src="Images/IDE/InlineSuggestions.png" alt="Inline Suggestions on/off" class="img center-content" style="max-width: 400px"> 
+  <p>
+    You will see an icon just like the one above in the bottom right corner of vs code, hovering over it will make the menu appear 
+    and disappear once you mouse out of the box while clicking the icon will keep it in place until clicking the icon again or clicking 
+    outside of the box. Once you see the menu, uncheck the Ghost text suggestions box. This will disable the suggestions. 
+  </p>
+  <hr>
+  <h5>Themes:</h5>
+  <p>
+    Changing the theme is pretty simple, though when I first started it was not placed where I could easily find the setting.
+    You can choose a default color theme, there are extensions you can install, or you can create a custom theme using a 
+    .json file in the settings folder. That is not a focus for beginners, though, the option is there. Feel free to look into 
+    it by searching on google or just go directly to the VS Code website and learn the entirty of the software there. Below are 
+    a few of the themes: 
+  </p>
+  <table class="smalltable" style="border: none">
+    <caption>Theme Examples</caption>
+      <tr>
+        <th class="BackgroundGray">Light 2026 Default Light</th>
+      </tr>
+      <tr>
+        <th><img src="Images/IDE/Themes/Light2026DefaultLight.png" alt="Default light 2026" class="img"></th>
+      </tr>
+      <tr>
+        <th class="BackgroundGray">Dark 2026 Default Dark</th>
+      </tr>
+      <tr>
+        <th><img src="Images/IDE/Themes/Dark2026DefaultDark.png" alt="Default Dark 2026" class="img"></th>
+      </tr>
+  </table>
+  <table class="largetable" style="border: none">
+    <caption>Theme Examples</caption>
+      <tr>
+        <th class="BackgroundGray">Light 2026 Default Light</th>
+        <td style="font-weight: bold;" class="BackgroundGray">Dark 2026 Default Dark</td>
+      </tr>
+      <tr style="border-bottom: 2px solid gray">
+        <th><img src="Images/IDE/Themes/Light2026DefaultLight.png" alt="Default light 2026" class="img"></th>
+        <td><img src="Images/IDE/Themes/Dark2026DefaultDark.png" alt="Default Dark 2026" class="img"></td>
+      </tr>
+      <tr>
+        <th class="BackgroundGray">Quiet Light</th>
+        <td style="font-weight: bold;" class="BackgroundGray">Abyss</td>
+      </tr>
+      <tr>
+        <th><img src="Images/IDE/Themes/QuietLight.png" alt="Quiet light" class="img"></th>
+        <td><img src="Images/IDE/Themes/Abyss.png" alt="Abyss" class="img"></td>
+      </tr>
+  </table>
+  <p>
+    The color themes setting is simple to locate. Down in the bottom left corner of VS Code you'll see the settings gear icon. 
+    In the popup menu, there is a themes category and under that, color themes will apear. The alternate route would be the keyboard
+    shorcut: Hold <span class="keyboard-key">Ctrl</span> key, then press <span class="keyboard-key">K</span>, then <span class="keyboard-key">T</span>. 
+    You will find that VS Code has these shortcuts diplayed throughout menu options.
+  </p>
+  </div>
+  <h3>Extensions/Information</h3>
+  <div class="center-content h3wrapper">
+  <p>
+    Before you start coding, you need to install the proper extensions for the language. This will place intellisense, debugger, syntax
+    highlighting, and project management into VS Code for a smooth experience.
+  </p>
+  <h4>Java</h4>
+  <div class="center-content h4wrapper">
+    <p> 
+      There are a total of 6 extensions; while you may not use all of them, it would not hurt to ensure that each extension is enabled individually
+      after they have all been installed.
+    </p>
+    <img src="Images/IDE/Extensions/Language/JavaExtensionPack.png" alt="Java Extension Pack" class="img center-content">
+    <br>
+    <table class="oddrow evenrow BorderBlack tablewidth">
+      <caption>Extensions in the pack</caption>
+        <tr>
+          <th>Language Support for Java(TM) by Red Hat</th>
+        </tr>
+        <tr>
+          <th>Debugger for Java</th>
+        </tr>
+        <tr>  
+          <th>Test Runner for Java</th>
+        </tr>
+        <tr>
+          <th>Maven for Java</th>
+        </tr>
+        <tr>  
+          <th>Gradle for Java</th>
+        </tr>
+        <tr>  
+          <th>Project Manager for Java</th>
+        </tr>
+    </table>
+    <br>
+    <hr>  
+  <h5>Settings:</h5>
+    <p>
+      You can turn off the Java inlay hints such as <b>x:</b> or <b>s:</b> to help with confusion as as you will learn proper coding over time. 
+      By default, it is set to literal; change this setting to <span>none</span>. Search the settings by either pressing <span class="keyboard-key">ctrl</span> +
+      <span class="keyboard-key">,</span> simultaneously or
+      locating the gear icon in the bottom left corner of the VS Code window. Type <span>java inlay</span> and it should be the first option.
+    </p>
+    <div id="Javainlay"></div>
+    <hr>
+  <h5>Common Issues:</h5>
+    <p>
+      You may or may not notice yellow squiggly lines at the top of the java text document indicating that you have not declared a package, 
+      syntax errors, or maybe a missing development kit. This is a common warning if the source folder for your project is not correct; however, 
+      that may not always solve the problem. When you try to run the program, you may get the message seen in the image:
+    </p>
+    <img src="Images/IDE/JDKCompileIssue.png" alt="JDK Compile Issue" class="img center-content">
+    <br>
+    <table style="width: 90%; max-width: 650px; border: none ">
+      <tr class="BackgroundGray BorderGray">
+        <th colspan="2">Solve Package Issue</th>
+      </tr>
+      <tr>
+        <td class="vAlignTop BorderLeftGray">Step&nbsp;1:</td>
+        <td class="columntextJ  BorderRightGray">Ensure that you have opened your root folder of your project in VS Code.</td>
+      </tr>
+	    <tr>
+        <td class="vAlignTop BorderLeftGray">Step&nbsp;2:</td>
+        <td class="columntextJ  BorderRightGray">If you have, save your project, exit VS Code and then open VS code again.</td>
+      </tr>
+      <tr>
+        <td class="vAlignTop BorderLeftGray">Step&nbsp;3:</td>
+        <td class="columntextJ  BorderRightGray">
+          If you are still encountering the warning you may have to try placing a .json file in the root directory of your project folder 
+          to force VS Code to recognize each file path; though, if installed correctly, this method should not be necessary.</td>
+      </tr>
+      <tr>
+        <th colspan="2" class="BackgroundGray BorderGray">JDK Missing</th>
+      </tr>
+      <tr class="BorderGray" style="border-top: none">
+        <td colspan="2">
+          Open the Command Prompt and run the command<br>
+          <span>java --version</span><br>
+          &rarr; This will check that you do in fact have a JDK version installed
+        </td>
+      </tr>
+    </table>
+    <p>
+      An alternative to these methods which may be prefered and dependent on your folder structure is package declareation.
+      At the top of your file you can write the package declaration that must meet the directory path exactly starting from the first
+      subfolder of the project folder until you reach the folder name that contains the project file.
+    </p>
+    <ul class="noBullet" style="text-align: center;">
+      <li>Example:</li>
+      <li><img src="Images/IDE/JavaPackageExample.png" alt="Java Package Example" class="img center-content"></li>
+    </ul>  
+    <p>
+      In the example above, the project folder is SDEV200 and the pacage declaration starts with the first subfolder path to the project file followed by 
+      a period. The YouDoIt folder contains the file in which are placing the package declaration ending the line with a semi-colon. you can put the file 
+      as deep in subfolders as needed, just remember the path for use within the program.
+    </p>
+  </div>
+  <h4>HTML</h4>
+  <div class="center-content h4wrapper">
+    <p>
+      Writing in HTML, you do not need anything special installed. There is an extention called Live Server that allows you to launch your web page from 
+      VS Code. While you could open the .html file from your folder, there are limitations and manual refreshing is required when changes are made in the 
+      IDE before they will reflect on the launched page. Live server hosts the site so that when you save, the browser automatically refreshes and you can 
+      see changes reflecting almost instantaneously. Using Live server does not make your website publicly accessible, it is local hosting only. 
+    </p>
+    <br>
+    <table class="oddrow BorderBlack tablewidth">
+      <caption>Extension</caption>
+        <tr>
+          <th>Live Server</th>
+          <td><img src="Images/IDE/Extensions/LocalLiveServerHosting.png" alt="Live Server" class="tableimg"></td>
+        </tr>
+    </table>
+  </div>
+  <h4>GitHub</h4>
+  <div class="center-content h4wrapper">
+    <p> 
+      There are a total of 5 extensions. Read through their features so you understand what each one does. Having all of them should not hurt 
+      anything you are doing.
+    </p>
+    <br>
+    <table class="oddrow evenrow BorderBlack tablewidth">
+      <caption>Individual Extensions</caption>
+        <tr>
+          <th>GitHub Actions</th>
+          <td><img src="Images/IDE/Extensions/GitHub/GitHubActions.png" alt="GitHubActions" class="tableimg"></td>
+        </tr> 
+        <tr>
+          <th>GitHub Code Spaces</th>
+          <td><img src="Images/IDE/Extensions/GitHub/GitHubCodeSpaces.png" alt="GitHubCodeSpaces" class="tableimg"></td>
+        </tr>
+        <tr>  
+          <th>GitHub Pull Requests</th>
+          <td><img src="Images/IDE/Extensions/GitHub/GitHubPullRequests.png" alt="GitHubPullRequests" class="tableimg"></td>
+        </tr>
+        <tr>
+          <th>GitHub Repositories</th>
+          <td><img src="Images/IDE/Extensions/GitHub/GitHubRepositories.png" alt="GitHubRepositories" class="tableimg"></td>
+        </tr>
+        <tr>  
+          <th>Remote Repositories</th>
+          <td><img src="Images/IDE/Extensions/GitHub/RemoteRepositories.png" alt="RemoteRepositories" class="tableimg"></td>
+        </tr>
+    </table>
+  </div>
+</div>
+</main>
+<footer>
+  Copyright &copy; 2026 Coding Help Center<br>
+  <a href="mailto:codinghelpcenter@example.com">codinghelpcenter@example.com</a>
+  <div><script>document.write("This page was last modified on: ", document.lastModified)</script></div>
+</footer>
+</div>  
+</body>
+</html>

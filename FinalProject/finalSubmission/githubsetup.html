@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visit Coding Help Center for information, common issues/error fixes, 
+                                      and an easy guide to setup software development tools.">
+    <link rel="stylesheet" href="codinghelpcenter.css">
+    <link rel="icon" href="Images/CHCLogo.png" sizes="32x32" type="image/x-icon">
+    <title>Coding Help Center</title>
+</head>
+<body>
+<div id="wrapper">
+ <header>
+  <h1><a href="index.html">Coding Help Center</a></h1>
+ </header>
+<nav>
+   <ul>
+    <li class="navimage"></li>
+    <li><a class="button" href="index.html">Home</a></li>
+    <li><a class="button" href="diagrams.html">Diagrams</a></li>
+    <li><a class="button" style="color:#0074a1">GitHub Setup</a></li>
+    <li><a class="button" href="languagesetup.html">Language Setup</a></li>
+    <li><a class="button" href="IDEs.html">IDE's</a></li>
+    <li><a class="button" href="resources.html">Resources</a></li>
+  </ul>
+</nav>
+<main>
+  <h2>Setup GitHub and Repositories</h2>
+  <h3 style="font-size: 1.2em; background-color: #1f1f1f; color: red;">Important note instructors:</h3>
+    <p>
+      Instead of creating multiple accounts, use this website to walk students through the setup process. 
+      Create a single GitHub account named for the course and use that account for each term. 
+      You can create a repository named after the exact class such as "SDEV200-Java-SP26-Term2" or 
+      "CSCI101_C++_FL26_Term1" to keep the process effectively simple and efficient, minimizing struggles 
+      while starting the course with a fresh set of eyes. If you do not want to overload the GitHub account 
+      with repositories, you can remove them by using GitHub Desktop which will be included here.
+    </p>
+    <h3>Create your GitHub account</h3>
+    <div class="center-content h3wrapper">
+    <p>
+      If you do not have a GitHub account, please go to <a href="https://github.com/" title="https://github.com">GitHub.com</a> 
+      and set up your account. Below is a photo of all you need, after setting it up, you need to verify the account 
+      using the GitHub email you recieved.
+    </p>
+    <div id="GitHubAccount"></div>
+    </div>
+    <h4>Optional: Setup GitHub Desktop</h4>
+    <div class="center-content h4wrapper">
+    <h5>Install and sign in:</h5>
+      <p>
+        If you plan on using VS Code exclusively as your IDE, this is an optional install and the <a href="IDEs.html">IDE's</a> page will go over 
+        installing Git. If you are using any other IDE or multiple IDE's, GitHub Desktop uses its own version of Git embedded in the application 
+        which allows you to push your projects to the GitHub website. After your account is created, you can start setting up your GitHub repositories using 
+        <a href="https://github.com/apps/desktop" title="https://github.com/apps/desktop">GitHub Desktop</a>. You will download and install the 
+        application, ensuring that you can easily access the shortcut icon to make changes as needed. Sign in using your GitHub account information.   
+      </p>
+      <div id="GitHubDesktop"></div>
+    <hr>
+    <h5>Create Repository:</h5>
+      <p>
+        Once you have successfully signed in you can immediately create a repository which you can push to your github account. I do want to note, 
+        you can create and push your files to GitHub using the GitHub Desktop application explicitly, so it does not matter which IDE you use as long as you are
+        saving your project files in the correct repository folder. To create a new repository click "Create new repository on your local drive" as 
+        seen below.
+    </p>
+    <div id="CreateRepo"></div>
+      <p>
+        Name the repository according to the project as this will be the projects root folder. Choose the location; I would recommend keeping your project on your local 
+        drive. Although you are placing the folder in your user documents folder, if you do not have one drive disabled, it will likely sync to the cloud. 
+        I personally create an entirely different folder where I store all my repositories.
+      </p>
+      <p style="border: 2px solid #00415a">
+        Once you have created your repository, you can open the folder in your IDE and start creating files to write code; however, if you have not installed the 
+        proper software for the language you want to write in, you will need to do that first. Visit the <a href="languagesetup.html">Language Setup</a> page which
+        includes a couple.
+      </p>
+    <hr>
+    <h5>Using GitHub Desktop:</h5>
+      <p>
+        Using the application is quite easy. After creating your first repository, you will see a menu on the left side of the window. Click the drop 
+        arrow in the top right, this will display the different repositories. above the repository list, you will see an add button with a drop arrow 
+        where there are options to Clone, Create new, or Add an existing repository as seen below.   
+      </p>
+      <div class="flow justify">
+        <div>   
+          <img src="Images/GitHub/GitHubDesktop/AfterLogin/AfterCreatingRepository.png" alt="Left Window Menu" width="320" height="203" class="center-content">
+          <img src="Images/GitHub/GitHubDesktop/AfterLogin/CloneCreateAddRepository.png" alt="Clone Create Add Repository" width="320" height="157"  style="padding-top: 10px" class="center-content smalltable">
+        </div>         
+        <div>
+          <img src="Images/GitHub/GitHubDesktop/AfterLogin/CloneCreateAddRepository.png" alt="Clone Create Add Repository" width="414" height="203"  class="center-content largetable">
+        </div>
+      </div>
+      <table style=" width: 100%; max-width: 650px; border: none ">
+        <colgroup>
+          <col style="width: 25%">
+          <col style="width: 75%">
+        </colgroup> 
+        <tr>
+          <th class="vAlignTop" style="text-decoration: underline; text-align: right;">Cloning:</th>
+          <td class="columntextJ">
+            When you choose to clone a repository, you create a local copy that you can edit, run, commit, and synchronize as usual. Signing into GitHub Desktop 
+            on another computer gives you access to repositories you have previously pushed to GitHub, allowing you to clone them onto the new computer and continue 
+            working on your projects.
+          </td>
+        </tr>
+        <tr>
+          <th class="vAlignTop" style="text-decoration: underline; text-align: right;">Add existing:</th>
+          <td class="columntextJ">
+            Adding an existing repository allows you to select a project folder on your computer that is already a Git repository but has not yet been 
+            published or pushed to GitHub. You can then manage the repository through GitHub Desktop and publish it to GitHub when you're ready.
+          </td>
+        </tr>
+      </table>
+      <h6 style="text-decoration: underline;">Commit and push</h6>
+      <p>
+        When you are ready to commit and push your files to GitHub, select the repository from the current repository list. If the embeeded Git recognizes changes in 
+        your code, the <span class="GithubDesktopButton">Commit to <b>main</b></span> button will become available, as shown below. After committing your 
+        changes, you must push them to GitHub. On the right side of the application window, you will see an area labeled "Push commits to the origin remote" 
+        with a <span class="GithubDesktopButton">Push origin</span> button. Clicking this button uploads your committed changes to GitHub, synchronizing 
+        your local repository with the online repository associated with your GitHub profile.
+      </p>
+      <div id="Commit"></div>
+      <br>
+      <div id="OriginPush"></div>
+      <h6 style="text-decoration: underline;">Remove Repository</h6>
+      <p>
+        If you would like to remove a repository from GitHub Desktop, simply right-click the repository you want to remove from the current repository list and select 
+        the option to remove it. This will not delete the project folder or files inside the folder from your computer, it will only remove the repository from the 
+        repository list in the application. Add an existing repository if you want to start pushing the project to GitHub again.
+      </p>
+  </div>
+</main>
+  <footer>
+    Copyright &copy; 2026 Coding Help Center<br>
+    <a href="mailto:codinghelpcenter@example.com">codinghelpcenter@example.com</a>
+    <div><script>document.write("This page was last modified on: ", document.lastModified)</script></div>
+  </footer>
+</div>  
+</body>
+</html>
+

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visit Coding Help Center for information, common issues/error fixes, 
+                                      and an easy guide to setup software development tools.">
+    <link rel="stylesheet" href="codinghelpcenter.css">
+    <link rel="icon" href="Images/CHCLogo.png" sizes="32x32" type="image/x-icon">
+    <title>Coding Help Center</title>
+</head>
+<body>
+<div id="wrapper">
+<header>
+  <h1><a href="index.html">Coding Help Center</a></h1>
+</header>
+
+
+<!-- submitNav changes display to none after form submit using JS file -->
+<nav id="submitNav">
+   <ul>
+    <li class="navimage"></li>
+    <li><a class="button" href="index.html">Home</a></li>
+    <li><a class="button" href="diagrams.html">Diagrams</a></li>
+    <li><a class="button" href="githubsetup.html">GitHub Setup</a></li>
+    <li><a class="button" href="languagesetup.html">Language Setup</a></li>
+    <li><a class="button" href="IDEs.html">IDE's</a></li>
+    <li><a class="button" href="resources.html">Resources</a></li>
+  </ul>
+</nav>
+
+
+<!-- Displays before form submit -->
+<main>
+  <div  id="main" style="display: block">
+  <h2>Feedback Center</h2>
+
+  <p>Fill out the form below to give feedback. Let us know what we can add or do to ensure a user friendly 
+     path to success is a possibility for anyone driven to learn.<br>
+     <b>Note: </b> All fields are required.
+  </p>
+
+  <form method="post" id="feedback">
+
+    <label for="Name">Name:<span style="color: red">*</span></label>
+    <input type="text" name="Name" id="Name" required>
+    
+    <!-- Uses JS file to validate format -->
+    <label for="Email">E-mail:<span style="color: red">*</span></label>
+    <input type="text" name="Email" id="Email" required>
+    <label id="emailError" style="color: red; display: none"></label>
+
+    <!-- Uses JS file to change remaining character count -->
+    <label for="text">Comments/Concerns<span style="color: red">*</span></label>
+    <textarea name="Comments" id="text"  rows="8" required maxlength="300" style="width: 400px"></textarea>
+    <label style="text-align: right;"><span id="characterCount" style="color: #978e57">300 characters remaining</span></label>
+    <input type="submit" value="submit" id="Submit" style="width: 80px;">
+  </form>
+  <br>
+    <a class="pagebutton" href="resources.html">Return to Resources</a>
+ </div>
+
+<!-- Displays after form submit using JS file -->
+<div id="submitMain">
+  <h2>Thank you for submitting feedback!</h2>
+
+  <ul class="noBullet">
+    <li><label id="feedbacklist">Name</label>: <label id="displayName"></label></li> 
+    <li><label>Email: </label><label id="displayEmail"></label></li>
+    <li><label>Comments: </label><label id="displayComments"></label></li>
+  </ul>
+
+    <p>
+      We will take your input into consideration and update the site as needed.
+    </p>
+
+    <a class="pagebutton" href="resources.html">Return to Resources</a>
+  </div>
+</main>
+
+<footer>
+  Copyright &copy; 2026 Coding Help Center<br>
+  <a href="mailto:codinghelpcenter@example.com">codinghelpcenter@example.com</a>
+  <div><script>document.write("This page was last modified on: ", document.lastModified)</script></div>
+</footer>
+</div>
+<script src="codinghelpcenter.js"></script>
+</body>
+</html>
